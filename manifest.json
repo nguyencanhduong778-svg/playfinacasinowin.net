@@ -1,0 +1,19 @@
+{
+    "name": "Playfina Casino \u2013 Jetzt spielen & gewinnen | Casino Playfina",
+    "short_name": "Playfina Casino",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "Playfina Casino f\u00fcr echtes Geld erleben | Playfina Online Casino mit sicheren Zahlungen & Bonusangeboten \u2013 Jetzt registrieren und starten!",
+    "icons": [
+        {
+            "src": "images/fav.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/fav.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
